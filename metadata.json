@@ -1,0 +1,5 @@
+{
+  "name": "Monopoly Dice Roller",
+  "description": "A visually appealing dice roller for playing Monopoly. It features a roll history, doubles tracking, and fun facts about the game powered by Gemini.",
+  "requestFramePermissions": []
+}
